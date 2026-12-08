@@ -32,15 +32,15 @@ Comparison of 3 nodes (1, 2, 4) vs 4 nodes (1, 2, 4, 6):
 **2 and 3. Error between nodes for sin(x):**
 Comparison of 3 nodes (0, 0.5, 1.0) and 4 nodes (0, 0.5, 1.0, 1.5):
 
-|x | 3 nodes | 4 nodes
-|0.1 | 0.00544 | 0.00119
-|0.2 | 0.00719 | 0.00151
-|0.3 | 0.00622 | 0.00126
-|0.4 | 0.00351 | 0.00068
-|0.6 | 0.00342 | 0.00058
-|0.7 | 0.00589 | 0.00092
-|0.8 | 0.00662 | 0.00094
-|0.9 | 0.00487 | 0.00062
-|1.4 | 0.06100 | 0.00160
+|x | 3 nodes | 4 nodes|
+|0.1 | 0.00544 | 0.00119|
+|0.2 | 0.00719 | 0.00151|
+|0.3 | 0.00622 | 0.00126|
+|0.4 | 0.00351 | 0.00068|
+|0.6 | 0.00342 | 0.00058|
+|0.7 | 0.00589 | 0.00092|
+|0.8 | 0.00662 | 0.00094|
+|0.9 | 0.00487 | 0.00062|
+|1.4 | 0.06100 | 0.00160|
 
 **Conclusion:** Adding the 4th node reduced the maximum error on [0; 1] from 0.00719 to 0.00151 (almost 5 times) and turned the extrapolation zone [1; 1.5] into an interpolation zone, reducing the error at x=1.4 from 0.061 to 0.0016.
