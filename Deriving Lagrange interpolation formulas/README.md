@@ -1,4 +1,4 @@
-# PR7 Report: Lagrange Interpolation
+# Lagrange Interpolation
 
 ## Part 1: Program Run
 
